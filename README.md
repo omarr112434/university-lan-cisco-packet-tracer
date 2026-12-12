@@ -11,7 +11,6 @@
 | Field | Detail |
 |---|---|
 | **Name** | Omar Hany Saed |
-| **Student ID** | 239372 |
 | **University** | British University in Egypt (BUE) |
 | **Module** | 25CSCN08I — Local/Wide Area Networks & Network Protocols |
 | **Date** | April 2026 |
@@ -125,16 +124,15 @@ vlan 40
 
 | File | Description |
 |---|---|
-| `final_report_omar239372.pdf` | **Phase 2 Final Report** — full documentation including topology, IP scheme, configurations, and testing screenshots |
-| `omar239372_complere_packet_tracer.pkt` | **Cisco Packet Tracer simulation file** — open in Packet Tracer 8.2+ to view and interact with the live network |
-| `LAN-WAN__NP_Project_Coursework_Orientation.pptx` | **Project orientation presentation** — coursework overview slides |
+| [`final-report.pdf`](final-report.pdf) | **Phase 2 Final Report** — full documentation including topology, IP scheme, configurations, and testing screenshots |
+| [`university-lan.pkt`](university-lan.pkt) | **Cisco Packet Tracer simulation file** — open in Packet Tracer 8.2+ to view and interact with the live network |
 
 ---
 
 ## 🔧 How to Open the Simulation
 
 1. Install **Cisco Packet Tracer 8.2** or later (free with Cisco Networking Academy account)
-2. Download `omar239372_complere_packet_tracer.pkt`
+2. Download `university-lan.pkt`
 3. Open it in Packet Tracer
 4. Click any device → **CLI** tab to view configurations
 5. Use `ping` from any PC's Command Prompt to test connectivity
